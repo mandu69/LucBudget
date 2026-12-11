@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#05070d">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>LucBudget · Nexus</title>
+  <link rel="stylesheet" href="css/style.css?v=5">
+</head>
+<body>
+  <div class="aurora"></div>
+  <div class="grid-bg"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">◈</span>
+      <div><b>LUCBUDGET</b><small>NEXUS · FINANCE</small></div>
+    </div>
+    <button class="icon-btn" data-act="settings" title="Réglages">⚙</button>
+  </header>
+
+  <main id="view"></main>
+
+  <nav class="dock">
+    <button data-tab="dash"><i>◉</i><span>Accueil</span></button>
+    <button data-tab="ops"><i>☰</i><span>Opés</span></button>
+    <button data-tab="comptes"><i>▣</i><span>Comptes</span></button>
+    <button data-tab="epargne"><i>◆</i><span>Épargne</span></button>
+    <button data-tab="recur"><i>↻</i><span>Récurr.</span></button>
+    <button data-tab="stats"><i>▲</i><span>Stats</span></button>
+  </nav>
+
+  <div id="modal" class="modal"></div>
+  <div id="lock" class="lock" hidden>
+    <div class="lock-box">
+      <div class="lock-ic">◈</div>
+      <h2>LucBudget verrouillé</h2>
+      <p class="hint">Utilise ton empreinte ou ton visage pour continuer.</p>
+      <button type="button" class="btn" id="lockBtn">Déverrouiller</button>
+      <p class="err" id="lockErr"></p>
+    </div>
+  </div>
+  <div id="toast" class="toast"></div>
+  <input type="file" id="importFile" accept="application/json" hidden>
+  <input type="file" id="csvFile" accept=".csv,text/csv" hidden>
+
+  <script src="js/pdf.js"></script>
+  <script src="js/app.js?v=7"></script>
+</body>
+</html>
